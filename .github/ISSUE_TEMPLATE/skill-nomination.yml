@@ -1,0 +1,72 @@
+name: Skill Nomination
+description: Nominate an Agent Skill or skill collection for claudeskills.xyz
+title: "[Nomination] "
+labels: ["nomination"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for nominating a skill for **[claudeskills.xyz](https://www.claudeskills.xyz/)**!
+        Submissions are reviewed manually — please include enough detail to evaluate how the skill works in practice.
+
+  - type: input
+    id: name
+    attributes:
+      label: Skill or Collection Name
+      placeholder: "e.g. grill-me or Matt Pocock Skills"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Repository or SKILL.md URL
+      description: Direct public GitHub URL to the SKILL.md file or skill collection repository.
+      placeholder: "https://github.com/owner/repo/blob/main/skills/example/SKILL.md"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Nomination Type
+      options:
+        - Individual Skill (SKILL.md)
+        - Skill Collection / Repository
+        - Marketplace / Plugin
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Primary Category
+      options:
+        - Requirements & Planning
+        - Architecture & Design
+        - Testing & Debugging
+        - Code Review & Git
+        - Frontend & UI Design
+        - DevOps & Infrastructure
+        - Productivity & Writing
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Why is this skill worth featuring?
+      description: What problem does it solve, and what makes it better than a generic prompt?
+      placeholder: "Describe the workflow, key strengths, and who benefits most."
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Real-world usage or examples (optional)
+      description: Links to example outputs, blog posts, videos, or notes from using it yourself.
+      placeholder: "Optional links or notes from trying this skill."
+    validations:
+      required: false
